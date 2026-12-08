@@ -1,0 +1,8 @@
+torch
+transformers==5.22.1
+easyocr
+gradio
+pandas
+requests
+sacrebleu
+pillow
