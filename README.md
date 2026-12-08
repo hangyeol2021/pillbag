@@ -44,7 +44,7 @@ python web_app.py      # Gradio 데모 (ckpt/ 에 학습된 가중치 필요)
 ```
 노트북 데모: `pillbag_app.ipynb`
 
-> 모델 가중치(`ckpt/`)와 원본 데이터(`data/`)는 용량·라이선스 문제로 저장소에 포함하지 않았습니다.
+> 데모 모델 가중치(`kobart-summarization_s0_filt.pt`)는 [Releases](https://github.com/hangyeol2021/pillbag/releases/tag/v1.0-model)에서 받아 `ckpt/`에 넣으세요. 원본 데이터(`data/`)는 라이선스 문제로 포함하지 않았습니다(`fetch_mfds.py`로 다시 받을 수 있음).
 
 ## 서버 배포 코드 (`deploy/`)
 AWS 데모 서버에서 쓰던 코드입니다. `web_app.py`(배포용 Gradio 앱), `yaksok_worker.py`(OCR·개인정보 가림·쉬운 말 변환·기록 저장을 처리하는 워커), `requirements.txt`. 워커는 `YAKSOK_URL`, `YAKSOK_TOKEN` 환경변수가 필요하며 키는 저장소에 넣지 않았습니다. 실행 기록 DB·로그·가중치는 제외했습니다.
